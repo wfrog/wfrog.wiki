@@ -31,7 +31,7 @@ Currently supported weather stations:
   * Scientific Sales Pro Touch Screen Weather Station
   * Topcom National Geographic 265NE
   * Watson W8681
-  * Any station using the [WESTEP protocol](WeatherStationEventProtocol.md)
+  * Any station using the [WESTEP protocol](WeatherStationEventProtocol)
 
 Currently supported weather data publishers:
   * www.wunderground.com
