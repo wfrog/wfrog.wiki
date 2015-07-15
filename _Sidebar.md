@@ -1,11 +1,11 @@
 ##Documentation
-[Installation](InstallationGuide.md)
-[User Manual](UserManual.md)  
-[Customization Guide](CustomizationGuide.md)  
-[Configuration Reference](http://www.windmaster.ch/wfrog/doc/)  
-[Developer's Guide](DeveloperGuide.md)  
-[Supported Stations](SupportedStations.md)  
-[Release Notes](ReleaseNotes.md)  
+ * [Installation](InstallationGuide.md)
+ * [User Manual](UserManual.md)  
+ * [Customization Guide](CustomizationGuide.md)  
+ * [Configuration Reference](http://www.windmaster.ch/wfrog/doc/)  
+ * [Developer's Guide](DeveloperGuide.md)  
+ * [Supported Stations](SupportedStations.md)  
+ * [Release Notes](ReleaseNotes.md)  
 
 [Troubleshooting FAQ](TroubleshootingFAQ.md)  
 
