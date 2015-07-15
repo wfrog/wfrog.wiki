@@ -1,8 +1,13 @@
-<p align='right'><a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows'>
-![windows download](images/windows_logo.png)</a>   
+<p align='right'>
+<a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows'>
+[[images/windows_logo.png]]
+</a>   
 <a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux'>
-<img src='images/linux_logo.png' border='0' /></a></p>
-<p align='center'><img src='images/logo-web.png' />
+[[images/linux_logo.png]]
+</a>
+</p>
+<p align='center'>
+[[images/logo_web.png]]
 <br />
 </p>
 <p align='center'><b>
