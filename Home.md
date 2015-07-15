@@ -7,7 +7,7 @@
 </a>
 </p>
 
-<div class="align-center">[[images/logo-web.png]]</div>
+<p align='center'>[[images/logo-web.png]]</p>
 
 [**Documentation**](InstallationGuide) | [**Supported Stations**](SupportedStations) | [**Online User Stations**](SeeItInAction) | [**Download**](http://code.google.com/p/wfrog/downloads/list) | [**User Forum**](http://groups.google.com/group/wfrog-users) | [**Release Notes**](ReleaseNotes) | [**Contribute**](Contribute) 
 
