@@ -1,4 +1,8 @@
-<p align='right'><a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows'><img src='http://wfrog.googlecode.com/svn/wiki/images/windows_logo.png' border='0' /></a>   <a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux'><img src='http://wfrog.googlecode.com/svn/wiki/images/linux_logo.png' border='0' /></a></p><p align='center'><img src='http://wfrog.googlecode.com/svn/wiki/images/logo-web.png' />
+<p align='right'><a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows'>
+<img src='images/windows_logo.png' border='0' /></a>   
+<a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux'>
+<img src='images/linux_logo.png' border='0' /></a></p>
+<p align='center'><img src='images/logo-web.png' />
 <br />
 </p>
 <p align='center'><b>
@@ -34,4 +38,4 @@ Currently supported weather data publishers:
 
 Tested on Linux, alpha stage on Windows and may work on OS X.
 
-<img src='http://wfrog.googlecode.com/svn/wiki/images/graphs.png' />
+<img src='images/graphs.png' />
