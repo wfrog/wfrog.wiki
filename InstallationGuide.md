@@ -1,4 +1,5 @@
-<p align='center'><img src='http://wfrog.googlecode.com/svn/wiki/images/logo-web.png' /></p>
+<p align='center'>[[images/logo-web.png]]</p>
+
 ## <img src='http://wfrog.googlecode.com/svn/wiki/images/ubuntu_logo.png' /> Debian, Ubuntu, Linux Mint ##
 _In fact, this will work with any debian based Linux distribution_
   * Download and install the latest wfrog package **.deb** file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2)
