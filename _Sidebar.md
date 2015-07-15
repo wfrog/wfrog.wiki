@@ -1,4 +1,4 @@
-*Documentation*
+##Documentation
 
 [Installation](InstallationGuide.md)  
 [User Manual](UserManual.md)  
