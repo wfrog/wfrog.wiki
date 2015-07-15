@@ -1,3 +1,5 @@
+<p align='center'>[[images/logo-web.png]]</p>
+
 # Your Contribution to wfrog #
 
 Besides the valuable activity in the [discussion group](http://groups.google.com/group/wfrog-users) and reported [issues](http://code.google.com/p/wfrog/issues/list), everyone is welcome to give a hand, even a small contribution.
