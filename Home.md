@@ -38,4 +38,4 @@ Currently supported weather data publishers:
 
 Tested on Linux, alpha stage on Windows and may work on OS X.
 
-(images/graphs.png)
+![wfrog example](images/graphs.png)
