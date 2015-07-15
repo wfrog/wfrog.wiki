@@ -10,9 +10,8 @@
 [[images/logo-web.png]]
 <br />
 </p>
-<p align='center'><b>
-<a href='InstallationGuide.md'>Documentation</a> | <a href='SupportedStations.md'>Supported Stations</a> | <a href='SeeItInAction.md'>Online User Stations</a> | <a href='http://code.google.com/p/wfrog/downloads/list'>Download</a> | <a href='http://groups.google.com/group/wfrog-users'>User Forum</a> | <a href='ReleaseNotes.md'>Release Notes</a> | <a href='Contribute.md'>Contribute</a></b>
-</p>
+
+[Documentation](InstallationGuide) | [Supported Stations](SupportedStations) | [Online User Stations](SeeItInAction) | <a href='http://code.google.com/p/wfrog/downloads/list'>Download</a> | [User Forum](http://groups.google.com/group/wfrog-users) | [Release Notes](ReleaseNotes) | [Contribute](Contribute)
 
 **wfrog** is a web-based weather station software with nice charts and many ways to publish them on the web, and much more...
 
