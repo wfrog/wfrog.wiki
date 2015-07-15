@@ -7,7 +7,7 @@
 </a>
 </p>
 <p align='center'>
-[[images/logo_web.png]]
+[[images/logo-web.png]]
 <br />
 </p>
 <p align='center'><b>
