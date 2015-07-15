@@ -23,8 +23,8 @@
 
 ##Design Discussions
  * [Developer Forum](http://groups.google.com/group/wfrog-dev)  
- * [Architecture](Architecture.md) of wfrog 0.9    
- * [Base Architecture](BaseArchitecture.md) (wfrog 0.5)  
+ * [Architecture](Architecture) of wfrog 0.9    
+ * [Base Architecture](BaseArchitecture) (wfrog 0.5)  
 
 ##External Links
  * [PyWeather](http://github.com/cmcginty/PyWeather)
