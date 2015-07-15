@@ -1,5 +1,5 @@
 <p align='right'><a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows'>
-<img src='images/windows_logo.png' border='0' /></a>   
+![windows download](images/windows_logo.png)</a>   
 <a href='http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux'>
 <img src='images/linux_logo.png' border='0' /></a></p>
 <p align='center'><img src='images/logo-web.png' />
