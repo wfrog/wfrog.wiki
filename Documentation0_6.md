@@ -1,6 +1,4 @@
-<p align='center'><img src='http://wfrog.googlecode.com/svn/wiki/images/logo-web.png' /></p>
-
-
+<p align='center'>[[images/logo-web.png]]</p>
 
 # Architecture #
 
