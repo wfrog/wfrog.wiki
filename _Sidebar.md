@@ -1,5 +1,5 @@
 ##Documentation
-[Installation](InstallationGuide.md)  
+[[Installation|InstallationGuide.md]]
 [User Manual](UserManual.md)  
 [Customization Guide](CustomizationGuide.md)  
 [Configuration Reference](http://www.windmaster.ch/wfrog/doc/)  
