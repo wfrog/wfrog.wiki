@@ -22,11 +22,11 @@
  * Follow [#wfrog](http://twitter.com/#!/search?q=%23wfrog) on Twitter  
 
 ##Design Discussions
- * [Developer Forum](http://groups.google.com/group/wfrog-dev')  
+ * [Developer Forum](http://groups.google.com/group/wfrog-dev)  
  * [Architecture](Architecture.md) of wfrog 0.9    
  * [Base Architecture](BaseArchitecture.md) (wfrog 0.5)  
 
 ##External Links
- * [PyWeather](href='http://github.com/cmcginty/PyWeather)
- * [pywws](href='http://code.google.com/p/pywws/)
- * [wfrog+munin](href='http://code.google.com/p/wfrogmunin/)
+ * [PyWeather](http://github.com/cmcginty/PyWeather)
+ * [pywws](http://code.google.com/p/pywws/)
+ * [wfrog+munin](http://code.google.com/p/wfrogmunin/)
