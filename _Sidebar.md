@@ -1,23 +1,23 @@
 ##Documentation
  * [Installation](InstallationGuide)
- * [User Manual](UserManual.md)  
- * [Customization Guide](CustomizationGuide.md)  
+ * [User Manual](UserManual)  
+ * [Customization Guide](CustomizationGuide)  
  * [Configuration Reference](http://www.windmaster.ch/wfrog/doc/)  
- * [Developer's Guide](DeveloperGuide.md)  
- * [Supported Stations](SupportedStations.md)  
- * [Release Notes](ReleaseNotes.md)  
+ * [Developer's Guide](DeveloperGuide)  
+ * [Supported Stations](SupportedStations)  
+ * [Release Notes](ReleaseNotes)  
 
- * [Troubleshooting FAQ](TroubleshootingFAQ.md)  
+ * [Troubleshooting FAQ](TroubleshootingFAQ)  
 
 ##Unmaintained Documents
- * [wfrog 0.6: Usage and Installation](Documentation0_6.md)  
- * [Installation on Voyage Linux](InstallOnVoyageLinux.md)  
- * [wfrog on ALIX3D2](InstallOn_Alix3D2_voyageLinux0_6_2.md)  
+ * [wfrog 0.6: Usage and Installation](Documentation0_6)  
+ * [Installation on Voyage Linux](InstallOnVoyageLinux)  
+ * [wfrog on ALIX3D2](InstallOn_Alix3D2_voyageLinux0_6_2)  
 
 ##Community
- * [Online Stations](SeeItInAction.md)  
+ * [Online Stations](SeeItInAction)  
  * [User Forum](http://groups.google.com/group/wfrog-users)  
- * [Contribute](Contribute.md)  
+ * [Contribute](Contribute)  
  * [#wfrog](at.efnet.org:9090/?channels=%23wfrog&Login=Login) on irc.efnet.org  
  * Follow [#wfrog](http://twitter.com/#!/search?q=%23wfrog) on Twitter  
 
