@@ -1,14 +1,13 @@
 <p align='center'>[[images/logo-web.png]]</p>
 
-## [[images/ubuntu_log.png]] Debian, Ubuntu, Linux Mint ##
+## <span>[[images/ubuntu_log.png]]</span> Debian, Ubuntu, Linux Mint ##
 _In fact, this will work with any debian based Linux distribution_
   * Download and install the latest wfrog package **.deb** file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2)
   * Plug your station and [check notes about your station model](SupportedStations).
   * Run `sudo wfrog` and answer the questions.
   * Open http://localhost:7680/
 
-[[images/linux_log.png]]
-## Other Linux Distributions ##
+## <span>[[images/linux_log.png]]</span> Other Linux Distributions ##
 
   * Download and decompress the latest **.tgz** wfrog distribution from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux) or checkout from GitHub.
   * Install the dependencies
@@ -25,7 +24,7 @@ sudo easy_install pygooglechart            # Chart rendering
   * Open http://localhost:7680/
 
 
-## <p align='right'>[[images/windows_logo.png]]</p> Windows ##
+## <span>[[images/windows_logo.png]]</span> Windows ##
 
   * Download and install the latest win32 wfrog zip file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows)
   * Plug your station and [check notes about your station model](SupportedStations).
