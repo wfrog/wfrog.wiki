@@ -11,7 +11,7 @@ If they stay at 9999, it means that the station is not properly recognized (see 
 
 **Q: My station seems not to be recognized.**
 
-A: Currently, only WMRS200 and WMR200 are auto-detected. If you have another station model, you need to [Customize the configuration and specify your station model](CustomizationGuide).
+A: Currently, only WMRS200 and WMR200 are auto-detected. If you have another station model, you need to [Customize the configuration](CustomizationGuide) and specify your station model.
 
 **Q: I don't have any clue what happens inside wfrog**
 
@@ -24,4 +24,4 @@ sudo wfrog -v
 
 2. To see errors on the console, check the log file: `/var/log/wfrog.log` for INFO level messages.
 
-3. [Customize the configuration](http://code.google.com/p/wfrog/wiki/CustomizationGuide#Preparing_the_customization) and change root log level in ` ~/.wfrog/wflogger/config/wfrog.yaml ` from `info` to `debug` and find the debug messages in `/var/log/wfrog.log`.
+3. [Customize the configuration](CustomizationGuide) and change root log level in ` ~/.wfrog/wflogger/config/wfrog.yaml ` from `info` to `debug` and find the debug messages in `/var/log/wfrog.log`.
