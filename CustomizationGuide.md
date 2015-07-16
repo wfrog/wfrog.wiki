@@ -1,5 +1,3 @@
-<p align='center'>[[images/logo-web.png]]</p>
-
 ## Architecture ##
 
 The wfrog architecture involves three functional modules:
