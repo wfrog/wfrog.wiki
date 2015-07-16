@@ -78,7 +78,7 @@ When a configuration is available at this location, it will be used instead of t
 
 Serial stations need to communicate via a port. To configure it:
 
-  * Be sure to have [prepared your custom configuration](http://code.google.com/p/wfrog/wiki/CustomizationGuide?ts=1283113562&updated=CustomizationGuide#Preparing_the_customization)
+  * Be sure to have [prepared your custom configuration](CustomizationGuide#Preparing_the_customization)
   * Modify the file `wfdriver/config/embedded.yaml` to uncomment and complete the port line under the station line.
 
 ## Configuring the renderer ##
