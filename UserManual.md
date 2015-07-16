@@ -1,5 +1,3 @@
-<p align='center'>[[images/logo-web.png]]</p>
-
 ## Troubleshooting ##
 
 When running wfrog on the command line without parameters, the errors are logged only in the `/var/log/wfrog.log` file.
