@@ -11,7 +11,7 @@ If they stay at 9999, it means that the station is not properly recognized (see 
 
 **Q: My station seems not to be recognized.**
 
-A: Currently, only WMRS200 and WMR200 are auto-detected. If you have another station model, you need to [Customize the configuration](http://code.google.com/p/wfrog/wiki/CustomizationGuide#Preparing_the_customization) and [specify your station model](http://code.google.com/p/wfrog/wiki/CustomizationGuide#Specifying_your_station_model).
+A: Currently, only WMRS200 and WMR200 are auto-detected. If you have another station model, you need to [Customize the configuration and specify your station model](CustomizationGuide).
 
 **Q: I don't have any clue what happens inside wfrog**
 
