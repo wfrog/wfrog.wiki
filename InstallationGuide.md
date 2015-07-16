@@ -24,7 +24,8 @@ sudo easy_install pygooglechart            # Chart rendering
   * Run `sudo bin/wfrog` and answer the questions.
   * Open http://localhost:7680/
 
-## [[windows_logo.png]] /> Windows ##
+
+## <p align='right'>[[images/windows_logo.png]]</p> Windows ##
 
   * Download and install the latest win32 wfrog zip file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DWindows)
   * Plug your station and [check notes about your station model](SupportedStations).
