@@ -1,5 +1,3 @@
-<p align='center'>[[images/logo-web.png]]</p>
-
 ## FAQ ##
 
 **Q: I start wfrog, nothing happens. Where is the graph window?**
