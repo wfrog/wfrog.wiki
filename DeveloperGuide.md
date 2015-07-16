@@ -1,5 +1,3 @@
-<p align='center'>[[images/logo-web.png]]</p>
-
 ## Generating the configuration reference HTML pages ##
 
 ```
