@@ -7,7 +7,8 @@ _In fact, this will work with any debian based Linux distribution_
   * Run `sudo wfrog` and answer the questions.
   * Open http://localhost:7680/
 
-## [[images/linux_log.png]] Other Linux Distributions ##
+[[images/linux_log.png]]
+## Other Linux Distributions ##
 
   * Download and decompress the latest **.tgz** wfrog distribution from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux) or checkout from GitHub.
   * Install the dependencies
