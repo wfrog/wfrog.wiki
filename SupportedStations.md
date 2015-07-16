@@ -25,13 +25,13 @@
 | <b>Watson</b> | W8681 | USB | Medium | No | !wh1080 | *1 | Yes | ? |
 
 Notes:
-1. See Fine Offset Electronics WH1080
-2. Needs third party pywws library (http://code.google.com/p/pywws/downloads/list). Install it as root with setup.py</code>.
-3. Needs third party ws2300 library (<a href='http://ace-host.stuart.id.au/russell/files/ws2300/'>http://ace-host.stuart.id.au/russell/files/ws2300/</a>). Run <code>sudo ./setup.py install</code> to make it visible to wfrog.
-4. Needs third party ws28xx library (<a href='https://github.com/dpeddi/ws-28xx/'>https://github.com/dpeddi/ws-28xx/</a>)
-5. Seems to return always the same value for gust and avg wind (see <a href='https://code.google.com/p/wfrog/issues/detail?id=117'>issue 117</a>)
-6. See La Crosse ws28xx
-
+  1. See Fine Offset Electronics WH1080
+  2. Needs third party pywws library (http://code.google.com/p/pywws/downloads/list). Install it as root with setup.py</code>.
+  3. Needs third party ws2300 library (<a href='http://ace-host.stuart.id.au/russell/files/ws2300/'>http://ace-host.stuart.id.au/russell/files/ws2300/</a>). Run <code>sudo ./setup.py install</code> to make it visible to wfrog.
+  4. Needs third party ws28xx library (<a href='https://github.com/dpeddi/ws-28xx/'>https://github.com/dpeddi/ws-28xx/</a>)
+  5. Seems to return always the same value for gust and avg wind (see <a href='https://code.google.com/p/wfrog/issues/detail?id=117'>issue 117</a>)
+  6. See La Crosse ws28xx
+ 
 
 Maturity level:
   * High: Users are actively using it.
