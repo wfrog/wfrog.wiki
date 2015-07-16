@@ -1,5 +1,3 @@
-<p align='center'>[[images/logo-web.png]]</p>
-
 ## [[images/ubuntu_logo.png]] Debian, Ubuntu, Linux Mint ##
 _In fact, this will work with any debian based Linux distribution_
   * Download and install the latest wfrog package **.deb** file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2)
