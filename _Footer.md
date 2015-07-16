@@ -1,0 +1,1 @@
+<p align='right'>[[images/small-frog.png]]</p>
