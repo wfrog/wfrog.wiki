@@ -1,13 +1,13 @@
 <p align='center'>[[images/logo-web.png]]</p>
 
-## <span>[[images/ubuntu_logo.png]]</span> Debian, Ubuntu, Linux Mint ##
+## [[images/ubuntu_logo.png]] Debian, Ubuntu, Linux Mint ##
 _In fact, this will work with any debian based Linux distribution_
   * Download and install the latest wfrog package **.deb** file from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2)
   * Plug your station and [check notes about your station model](SupportedStations).
   * Run `sudo wfrog` and answer the questions.
   * Open http://localhost:7680/
 
-## <span>[[images/linux_logo.png]]</span> Other Linux Distributions ##
+## [[images/linux_logo.png]] Other Linux Distributions ##
 
   * Download and decompress the latest **.tgz** wfrog distribution from the [download page](http://code.google.com/p/wfrog/downloads/list?can=2&q=OpSys%3DLinux) or checkout from GitHub.
   * Install the dependencies
