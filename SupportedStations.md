@@ -1,16 +1,10 @@
-Maturity level:
-  * High: Users are actively using it.
-  * Medium: Reported to be working.
-  * Low: Support has been recently implemented.
-
 | **Vendor**| **Model** | **Link** | **Maturity** | **Auto-Detect** | **Driver** | **Notes** | **Linux** | **Windows** |
 |:----------|:----------|:---------|:-------------|:----------------|:-----------|:----------|:----------|:------------|
 | **Ambient Weather** | WS1080 | USB | Medium | No | !wh1080 | See Fine Offset Electronics WH1080 | Yes | ? |
 | **Davis** | VantagePro | Serial / USB? | High | No | !vantagepro2 | | Yes | ? |
 | | VantagePro2 | Serial / USB? | High | No | !vantagepro2 | | Yes | ? |
 | **Elecsa** | AstroTouch 6975 | USB | Medium | No | !wh1080 | See Fine Offset Electronics WH1080 | Yes | ? |
-| **Fine Offset Electronics** | WH1080, WH1080PC | USB | Medium | No | !wh1080 | Needs third party pywws library (http://code.google.com/p/pywws/downloads/list). 
-Install it as root with setup.py</code>. | Yes | ? |
+| **Fine Offset Electronics** | WH1080, WH1080PC | USB | Medium | No | !wh1080 | Needs third party pywws library (http://code.google.com/p/pywws/downloads/list). Install it as root with setup.py</code>. | Yes | ? |
 | | WH1081 | USB | Medium | No | !wh1080 | See WH1080 | Yes | ? |
 | | WH1090 | USB | Medium | No | !wh1080 | See WH1080 | Yes | ? |
 | | WH1091 | USB | Medium | No | !wh1080 | See WH1080 | Yes | ? |
@@ -29,4 +23,12 @@ Install it as root with setup.py</code>. | Yes | ? |
 | <b>TFA Dostmann</b> | Primus | USB | Low | Yes | !ws28xx | See La Crosse ws28xx | Yes | ? |
 | <b>Topcom National Geographic</b> | 265NE | USB | Medium | No | !wh1080 | See Fine Offset Electronics WH1080 | Yes | ? |
 | <b>Watson</b> | W8681 | USB | Medium | No | !wh1080 | See Fine Offset Electronics WH1080 | Yes | ? |
+
+
+
+Maturity level:
+  * High: Users are actively using it.
+  * Medium: Reported to be working.
+  * Low: Support has been recently implemented.
+
 Note that some USB drivers in Linux need to be run as root.
